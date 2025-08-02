@@ -2,12 +2,12 @@ const AUTH_URL = "http://20.244.56.144/evaluation-service/auth";
 const LOGS_URL = "http://20.244.56.144/evaluation-service/logs";
 
 const authPayload = {
-    email: "mohamedakrams22it@psnacet.edu.in",
-    name: "Mohamed Akram",
-    rollNo: "92132223091",
-    accessCode: "rBPfSS",
-    clientID: "c5a4d2bc-958b-43d6-b6cc-105bf682bced",
-    clientSecret: "ZkKJfZCJYgUMyMEu"
+       email: "jeevanneswar20@gmail.com",
+       name: "Jeevanneswar",
+       rollNo: "92132223061",
+       accessCode: "rBPfSS",
+       clientID: "0dca1074-e750-46eb-a540-2225f580aa0d",
+       clientSecret: "YYCCjzStfwExGHgD"
 };
 
 async function getAuthToken(): Promise<string> {
